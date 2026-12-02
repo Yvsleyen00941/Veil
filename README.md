@@ -135,7 +135,7 @@ build/Build/Products/Debug/Veil.app/Contents/MacOS/Veil -VeilFreezeOnLaunch YES 
 
 - Settings: a shortcut recorder, and a list of apps never to suggest.
 - Windows: DirectComposition with an Acrylic backdrop, window bounds from `DwmGetWindowAttribute`.
-- Notarisation and a Homebrew cask.
+- Notarisation.
 
 ## License
 
