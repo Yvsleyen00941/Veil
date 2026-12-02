@@ -1,0 +1,402 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0185138843A969B18CDC2C42 /* Shots.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72A01E5650B61C81B4DB99BF /* Shots.swift */; };
+		01B35CD1A33F6F4AC263EF5E /* FrostWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9DA0594C07EAFE1CF6AA2C69 /* FrostWindow.swift */; };
+		0A58B61E918379DCB773278A /* Apps.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49BA89325D16BA6B3B1CA57D /* Apps.swift */; };
+		3BF54EE85F4E6632BB8B01C6 /* FrostRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91A543FF981BCD6286F9EA0B /* FrostRenderer.swift */; };
+		3F54B67BFC4B8F9AC37DA57D /* FrostController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B750EE621D8B3868C8967FF /* FrostController.swift */; };
+		4D96D93555EDB1ED686B9C55 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57EBB48625544E9EF689C005 /* AppDelegate.swift */; };
+		51FB1F634CF69B5454236F98 /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19676C33E45B3147702A418C /* Support.swift */; };
+		78C9571706ADBBDF6A5C0CCC /* FocusSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24C558CB5822041A882E8CD1 /* FocusSession.swift */; };
+		8BCECC70056E0A3F03A6EE42 /* ThawView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C76CD02D0FF5AD5F8D8BA06C /* ThawView.swift */; };
+		8F640C102186F39EE76BF932 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 756837CE763E0F6288C1C8DA /* Assets.xcassets */; };
+		9B688A9BE865D374936B9877 /* FreezeFrames.swift in Sources */ = {isa = PBXBuildFile; fileRef = 081BB34AF2117C8C275C0715 /* FreezeFrames.swift */; };
+		AB2099E79D18624232318F6E /* ThawPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A0BDCC67D8F626F4974E3A5 /* ThawPanel.swift */; };
+		B2F534B57948D789879AF2FF /* HotKeys.swift in Sources */ = {isa = PBXBuildFile; fileRef = EDCC50F91B658442E357904D /* HotKeys.swift */; };
+		BAD663DE5A52858DCC627CAA /* FrostView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F193C82153027F6370A5326 /* FrostView.swift */; };
+		BFEEA7A05FBDA7DC7A05B266 /* ThawModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79B12EAB2884C346D55CB660 /* ThawModel.swift */; };
+		D79DF9C3BD2C5E8B239CA378 /* WindowCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = F35D0EA2CA032C18AE392BBA /* WindowCatalog.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		03B859D07A35918BDFCBCF1D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		081BB34AF2117C8C275C0715 /* FreezeFrames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreezeFrames.swift; sourceTree = "<group>"; };
+		19676C33E45B3147702A418C /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+		24C558CB5822041A882E8CD1 /* FocusSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FocusSession.swift; sourceTree = "<group>"; };
+		2F193C82153027F6370A5326 /* FrostView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostView.swift; sourceTree = "<group>"; };
+		49BA89325D16BA6B3B1CA57D /* Apps.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Apps.swift; sourceTree = "<group>"; };
+		4B750EE621D8B3868C8967FF /* FrostController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostController.swift; sourceTree = "<group>"; };
+		57EBB48625544E9EF689C005 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		6A0BDCC67D8F626F4974E3A5 /* ThawPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThawPanel.swift; sourceTree = "<group>"; };
+		72A01E5650B61C81B4DB99BF /* Shots.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shots.swift; sourceTree = "<group>"; };
+		756837CE763E0F6288C1C8DA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		79B12EAB2884C346D55CB660 /* ThawModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThawModel.swift; sourceTree = "<group>"; };
+		91A543FF981BCD6286F9EA0B /* FrostRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostRenderer.swift; sourceTree = "<group>"; };
+		9DA0594C07EAFE1CF6AA2C69 /* FrostWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrostWindow.swift; sourceTree = "<group>"; };
+		C27B23FAFE3C177EB5040C6C /* Veil.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Veil.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C76CD02D0FF5AD5F8D8BA06C /* ThawView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThawView.swift; sourceTree = "<group>"; };
+		EDCC50F91B658442E357904D /* HotKeys.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKeys.swift; sourceTree = "<group>"; };
+		F35D0EA2CA032C18AE392BBA /* WindowCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindowCatalog.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		02B5F173753D5BF3C9C3C8FB /* Focus */ = {
+			isa = PBXGroup;
+			children = (
+				49BA89325D16BA6B3B1CA57D /* Apps.swift */,
+				24C558CB5822041A882E8CD1 /* FocusSession.swift */,
+				79B12EAB2884C346D55CB660 /* ThawModel.swift */,
+				F35D0EA2CA032C18AE392BBA /* WindowCatalog.swift */,
+			);
+			path = Focus;
+			sourceTree = "<group>";
+		};
+		09CC981621B39C54714921CB /* Thaw */ = {
+			isa = PBXGroup;
+			children = (
+				6A0BDCC67D8F626F4974E3A5 /* ThawPanel.swift */,
+				C76CD02D0FF5AD5F8D8BA06C /* ThawView.swift */,
+			);
+			path = Thaw;
+			sourceTree = "<group>";
+		};
+		5D17F2C51DF361C4BA81680B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C27B23FAFE3C177EB5040C6C /* Veil.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74AB7874A77191B183EBC75A /* App */ = {
+			isa = PBXGroup;
+			children = (
+				57EBB48625544E9EF689C005 /* AppDelegate.swift */,
+				EDCC50F91B658442E357904D /* HotKeys.swift */,
+				72A01E5650B61C81B4DB99BF /* Shots.swift */,
+				19676C33E45B3147702A418C /* Support.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		913301897DAB1C297124E87F /* Frost */ = {
+			isa = PBXGroup;
+			children = (
+				081BB34AF2117C8C275C0715 /* FreezeFrames.swift */,
+				4B750EE621D8B3868C8967FF /* FrostController.swift */,
+				91A543FF981BCD6286F9EA0B /* FrostRenderer.swift */,
+				2F193C82153027F6370A5326 /* FrostView.swift */,
+				9DA0594C07EAFE1CF6AA2C69 /* FrostWindow.swift */,
+			);
+			path = Frost;
+			sourceTree = "<group>";
+		};
+		D1C0CE43E804C61EAEF06722 = {
+			isa = PBXGroup;
+			children = (
+				EDAB5D0219781696A708CEB3 /* Veil */,
+				5D17F2C51DF361C4BA81680B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EDAB5D0219781696A708CEB3 /* Veil */ = {
+			isa = PBXGroup;
+			children = (
+				756837CE763E0F6288C1C8DA /* Assets.xcassets */,
+				03B859D07A35918BDFCBCF1D /* Info.plist */,
+				74AB7874A77191B183EBC75A /* App */,
+				02B5F173753D5BF3C9C3C8FB /* Focus */,
+				913301897DAB1C297124E87F /* Frost */,
+				09CC981621B39C54714921CB /* Thaw */,
+			);
+			path = Veil;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		801C7AA53D4F046F4C345882 /* Veil */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 03F464A0DF4BCA1ED21A7E71 /* Build configuration list for PBXNativeTarget "Veil" */;
+			buildPhases = (
+				FF2D38BF50B0933E192BDAF0 /* Sources */,
+				11ADAFE04EF9A3A7EB43C690 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Veil;
+			packageProductDependencies = (
+			);
+			productName = Veil;
+			productReference = C27B23FAFE3C177EB5040C6C /* Veil.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C4D6CD16DB62B52C15013FC5 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					801C7AA53D4F046F4C345882 = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 45B919B56ACB645EA9A6B199 /* Build configuration list for PBXProject "Veil" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = D1C0CE43E804C61EAEF06722;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5D17F2C51DF361C4BA81680B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				801C7AA53D4F046F4C345882 /* Veil */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		11ADAFE04EF9A3A7EB43C690 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F640C102186F39EE76BF932 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FF2D38BF50B0933E192BDAF0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4D96D93555EDB1ED686B9C55 /* AppDelegate.swift in Sources */,
+				0A58B61E918379DCB773278A /* Apps.swift in Sources */,
+				78C9571706ADBBDF6A5C0CCC /* FocusSession.swift in Sources */,
+				9B688A9BE865D374936B9877 /* FreezeFrames.swift in Sources */,
+				3F54B67BFC4B8F9AC37DA57D /* FrostController.swift in Sources */,
+				3BF54EE85F4E6632BB8B01C6 /* FrostRenderer.swift in Sources */,
+				BAD663DE5A52858DCC627CAA /* FrostView.swift in Sources */,
+				01B35CD1A33F6F4AC263EF5E /* FrostWindow.swift in Sources */,
+				B2F534B57948D789879AF2FF /* HotKeys.swift in Sources */,
+				0185138843A969B18CDC2C42 /* Shots.swift in Sources */,
+				51FB1F634CF69B5454236F98 /* Support.swift in Sources */,
+				BFEEA7A05FBDA7DC7A05B266 /* ThawModel.swift in Sources */,
+				AB2099E79D18624232318F6E /* ThawPanel.swift in Sources */,
+				8BCECC70056E0A3F03A6EE42 /* ThawView.swift in Sources */,
+				D79DF9C3BD2C5E8B239CA378 /* WindowCatalog.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2CCE76358115611314DB2FA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		56EBFBFD0F230AC80619CAA5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Veil/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yorben.Veil;
+				PRODUCT_NAME = Veil;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		6D144FA9116B6B678F6C8932 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		89C3E18B3BC266B688F93C01 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Veil/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yorben.Veil;
+				PRODUCT_NAME = Veil;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		03F464A0DF4BCA1ED21A7E71 /* Build configuration list for PBXNativeTarget "Veil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				56EBFBFD0F230AC80619CAA5 /* Debug */,
+				89C3E18B3BC266B688F93C01 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		45B919B56ACB645EA9A6B199 /* Build configuration list for PBXProject "Veil" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CCE76358115611314DB2FA9 /* Debug */,
+				6D144FA9116B6B678F6C8932 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C4D6CD16DB62B52C15013FC5 /* Project object */;
+}

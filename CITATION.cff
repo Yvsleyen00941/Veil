@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or reference Veil, please cite it as below."
+authors:
+  - family-names: "Vander Sleyen"
+    given-names: "Yorben"
+    website: "https://yorben.me/veil/"
+title: "Veil: a macOS focus app that frosts over everything except two apps"
+version: 0.1.0
+date-released: 2026-12-02
+url: "https://github.com/Yvsleyen00941/Veil"

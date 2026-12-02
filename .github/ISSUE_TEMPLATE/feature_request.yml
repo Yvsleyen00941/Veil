@@ -1,0 +1,22 @@
+name: Feature Request
+description: Suggest an idea or enhancement for Veil
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for contributing to Veil! Please describe the feature you would like to see.
+  - type: textarea
+    id: description
+    attributes:
+      label: Feature Description
+      description: Clear and concise description of what you want to happen.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Use Case / Context
+      description: Which apps do you keep clear together, and on which screens?
+    validations:
+      required: false
