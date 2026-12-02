@@ -12,6 +12,8 @@ Veil lays a sheet of frost over your whole screen, except the apps you're workin
 than two of them. It's [Rime](https://github.com/Yvsleyen00941/Rime)'s frozen screen made system-wide:
 Rime keeps one PDF page clear, Veil keeps your two apps clear, whatever they are.
 
+![Veil in action: the screen freezes over, one more app stays clear, and a third app has to knock](docs/veil.gif)
+
 ![Two documents side by side on frosted ice, with Veil's small pill at the top of the screen](docs/pair.webp)
 
 <sub>The ice and the menu are Veil's own. The documents in these pictures are made up.</sub>
@@ -136,6 +138,16 @@ build/Build/Products/Debug/Veil.app/Contents/MacOS/Veil -VeilFreezeOnLaunch YES 
 - Settings: a shortcut recorder, and a list of apps never to suggest.
 - Windows: DirectComposition with an Acrylic backdrop, window bounds from `DwmGetWindowAttribute`.
 - Notarisation.
+
+## More apps by Yorben
+
+All free and open source.
+
+- **[Rime](https://github.com/Yvsleyen00941/Rime)**: PDF reader for Mac: only the page is left, the rest freezes over. [Website](https://yorben.me/rime/)
+- **[Tape](https://github.com/Yvsleyen00941/Tape)**: Stock ticker in the empty corner beside the Dock. [Website](https://yorben.me/tape/)
+- **[Needle](https://github.com/Yvsleyen00941/Needle)**: What’s playing, in the empty corner beside the Dock. [Website](https://yorben.me/needle/)
+- **[Cockpit](https://github.com/Yvsleyen00941/Cockpit)**: Your day on one screen, for Mac and iPad. [Website](https://yorben.me/cockpit/)
+- **[Waybill](https://github.com/Yvsleyen00941/Waybill)**: A delivery game for iPad, in 3D. [Website](https://yorben.me/waybill/)
 
 ## License
 
