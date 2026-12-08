@@ -144,6 +144,8 @@ build/Build/Products/Debug/Veil.app/Contents/MacOS/Veil -VeilFreezeOnLaunch YES 
 All free and open source.
 
 - **[Frostline](https://github.com/Yvsleyen00941/Frostline)**: Free snow app for Mac and Windows: snow piles up on your windows and a little red plow clears it. [Website](https://yorben.me/frostline/)
+- **[Hup](https://github.com/Yvsleyen00941/Hup)**: Study buddy for Mac and Windows: open TikTok or Shorts while you study and a little guy smashes the tab shut. [Website](https://yorben.me/hup/)
+- **[Snow for websites](https://github.com/Yvsleyen00941/frostline-snow)**: Frostline's snow on any website, in one line of code. [Website](https://yorben.me/snow/)
 - **[Rime](https://github.com/Yvsleyen00941/Rime)**: PDF reader for Mac: only the page is left, the rest freezes over. [Website](https://yorben.me/rime/)
 - **[Tape](https://github.com/Yvsleyen00941/Tape)**: Stock ticker in the empty corner beside the Dock. [Website](https://yorben.me/tape/)
 - **[Needle](https://github.com/Yvsleyen00941/Needle)**: What’s playing, in the empty corner beside the Dock. [Website](https://yorben.me/needle/)
