@@ -6,7 +6,9 @@
 [![Swift](https://img.shields.io/badge/Swift-5-orange?style=flat-square&logo=swift)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-macOS%2026%2B-lightgrey?style=flat-square&logo=apple)](https://yorben.me/veil/)
 
-Only what you're working on. Everything else freezes over.
+**Veil is a free, open-source focus app for Mac.** It covers the whole screen in frosted ice, the Dock and
+the menu bar included, except the one or two apps you're working in. Only what you're working on.
+Everything else freezes over.
 
 Veil lays a sheet of frost over your whole screen, except the apps you're working in, and never more
 than two of them. It's [Rime](https://github.com/Yvsleyen00941/Rime)'s frozen screen made system-wide:
@@ -141,6 +143,11 @@ build/Build/Products/Debug/Veil.app/Contents/MacOS/Veil -VeilFreezeOnLaunch YES 
 - Settings: a shortcut recorder, and a list of apps never to suggest.
 - Windows: DirectComposition with an Acrylic backdrop, window bounds from `DwmGetWindowAttribute`.
 - Notarisation.
+
+## Guides
+
+- [How to dim or hide background windows on a Mac](https://yorben.me/guides/dim-background-windows-mac/)
+- [Free HazeOver alternatives for Mac, compared](https://yorben.me/guides/hazeover-alternatives/)
 
 ## More apps by Yorben
 
