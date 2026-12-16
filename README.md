@@ -28,7 +28,7 @@ This is version 0.1, the first public version, for macOS. The identity and the d
 
 ## Install
 
-- **Download:** get `Veil-macOS-v0.1.0.zip` from [Releases](https://github.com/Yvsleyen00941/Veil/releases/latest),
+- **Download:** get `Veil-macOS-v0.1.1.zip` from [Releases](https://github.com/Yvsleyen00941/Veil/releases/latest),
   unzip it and move Veil to Applications.
 - **Homebrew:** `brew install --cask Yvsleyen00941/tap/veil`
 

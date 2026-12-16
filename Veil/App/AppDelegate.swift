@@ -62,6 +62,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         let about = NSMenuItem(title: "Veil 0.1 — Only what you're working on.", action: nil, keyEquivalent: "")
         about.isEnabled = false
         menu.addItem(about)
+        let coffee = NSMenuItem(title: "Buy me a coffee…", action: #selector(openCoffee), keyEquivalent: "")
+        coffee.target = self
+        menu.addItem(coffee)
         let quit = NSMenuItem(title: "Quit Veil", action: #selector(NSApplication.terminate(_:)), keyEquivalent: "q")
         menu.addItem(quit)
         statusItem.menu = menu
@@ -76,6 +79,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         shortcutItem?.title = shortcutTaken
             ? "Shortcut: \(shortcut) (⌥ Space is taken by another app)"
             : "Shortcut: \(shortcut)"
+    }
+
+    /// Veil is free; this opens the tip page in the browser. Veil itself never goes online.
+    @objc private func openCoffee() {
+        NSWorkspace.shared.open(URL(string: "https://yorben.me/coffee/")!)
     }
 
     @objc private func toggleFrost() {
